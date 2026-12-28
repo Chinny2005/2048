@@ -270,7 +270,3 @@ If you want to check things manually on Windows:
 - Add undo, saved high scores and saved games.
 - Build a graphical interface on top of the same game engine.
 - Set up continuous integration to build and test on Windows automatically.
-
-## Attribution
-
-This project is based on an existing educational 2048 programming exercise and its reference materials. I don't claim the original puzzle concept or the underlying course materials as my own. If you distribute any of the source code, please respect the original contributors' rights, any applicable licenses and the course's publication rules.
